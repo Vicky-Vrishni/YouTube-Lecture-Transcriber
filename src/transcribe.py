@@ -7,7 +7,7 @@ from faster_whisper import WhisperModel
 
 def transcribe_audio(audio_path: str, model_size: str = "small") -> Path:
     """Transcribe an audio file and save the transcript as a .txt file."""
-    # int8 keeps memory usage low and runs well on a normal laptop CPU
+    # int8 keeps memory usage low and runs well on a normal laptop CPU 
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
 
     # language=None lets the model auto-detect Hindi or English
